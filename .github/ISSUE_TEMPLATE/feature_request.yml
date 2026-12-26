@@ -1,0 +1,23 @@
+name: Feature Request / 功能建议
+description: Suggest a new workflow or improvement for Zotero Assistant
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你遇到的研究或使用痛点 / Problem Statement
+      description: 描述一下当前哪些操作比较耗时或容易出错。
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: 期望的解决方案 / Proposed Solution
+      description: 如果由你来设计，希望插件怎么工作？
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 补充说明（可选）/ Additional Context
