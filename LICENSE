@@ -1,0 +1,29 @@
+Hesperos Lab End-User License Agreement (EULA)
+Copyright (c) 2026 Hesperos Lab (https://hesperosai.com). All rights reserved.
+
+1. Scope of License
+   This software distribution (compiled plugin packages, desktop installers, and
+   documentation) is proprietary closed-source software. You are granted a
+   limited, non-exclusive, non-transferable, revocable license to install and
+   use the Free Tier features, and (with a valid active license key) the Pro
+   features, solely for personal or authorized team research and productivity.
+
+2. Restrictions
+   Except as expressly permitted by applicable law, you may not redistribute,
+   sublicense, rent, resell, reverse engineer, decompile, disassemble, or bypass
+   licensing checks in the software.
+
+3. Data & Privacy
+   User library files, PDFs, annotations, and Markdown notes remain locally on
+   your device unless you explicitly invoke optional online features (such as
+   citation verification, AI processing, cloud account sign-in, or publishing
+   integrations). See https://za.hesperosai.com/privacy for details.
+
+4. Disclaimer of Warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+5. Contact
+   Support: support@hesperosai.com
+   Issues:  https://github.com/hesperos-lab/zotero-assistant/issues
