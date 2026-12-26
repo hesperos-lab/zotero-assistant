@@ -1,5 +1,10 @@
 # Changelog
 
+## v4.5.5 (2026-12-26)
+- **Simplified First-Run Onboarding**: Combined sign-in and 14-day free trial into one primary button (signing in automatically syncs paid Pro or claims the 14-day trial with zero errors); tucked license/CDK key entry under a collapsed-by-default “Advanced” toggle; added a quick `中文 / EN` switch.
+- **On-Demand Bilingual PDF Engine (Scheme A)**: The main installer stays lightweight and fast (~8.4 MB); both the Zotero panel and web console now offer a 1-click “Download & Enable Engine” flow with live progress, COS/R2 automatic mirror fallback, and SHA-256 verification.
+- Added `?upgrade=1` deep-link support for the console upgrade modal.
+
 ## v4.5.2 (2026-12-25)
 - Added native macOS graphical **`.pkg` installer** (`Zotero-Assistant-Installer-macOS-arm64.pkg`): installs cleanly to `/Applications`, clears quarantine attributes, and launches the setup wizard automatically—zero Terminal commands required.
 - Simplified `/download` and `/en/download` to beginner-friendly mouse-only instructions and wired automated publishing to `hesperos-lab/zotero-assistant`.
