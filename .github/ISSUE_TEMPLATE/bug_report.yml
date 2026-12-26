@@ -1,0 +1,46 @@
+name: Bug Report / 问题反馈
+description: Report a bug in Zotero Assistant (please do not post license keys or private PDFs)
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请勿粘贴授权码、邮箱密码或含隐私的论文原文。
+        Please do not include license keys, tokens, or private documents.
+  - type: input
+    id: version
+    attributes:
+      label: Zotero Assistant 版本 / Version
+      placeholder: "e.g. 4.5.0"
+    validations:
+      required: true
+  - type: input
+    id: zotero-version
+    attributes:
+      label: Zotero 版本 / Zotero Version
+      placeholder: "e.g. Zotero 7.0.15"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: 操作系统 / OS
+      options:
+        - macOS (Apple Silicon / arm64)
+        - Windows (x64)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤 / Description & Steps to Reproduce
+      description: 请说明你做了什么操作、实际发生了什么、期望结果是什么。
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 相关日志或截图（可选）/ Logs or Screenshots (optional)
+      description: 如有报错提示，请脱敏后粘贴在此。
