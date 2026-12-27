@@ -1,5 +1,10 @@
 # Changelog
 
+## v4.5.6 (2026-12-27)
+- **Zotero-Managed Auto-Wake & Auto-Exit**: The local companion engine now starts on demand when Zotero opens and cleanly exits (with full child-process cleanup) when Zotero closes—zero idle background footprint; added 1-click "Restart Core" controls in the Zotero panel and console.
+- **Standalone `.xpi` Plugin-Market Onboarding**: When users install only `zotero-assistant.xpi` from a plugin market, the offline bar and trial card now surface a direct download link for the ~8 MB companion engine alongside a Retry button.
+- **Reliability & UI Polish**: Installed real `.xpi` archives for reliable Dock launches on macOS and aligned General Settings card heights in the console.
+
 ## v4.5.5 (2026-12-26)
 - **Simplified First-Run Onboarding**: Combined sign-in and 14-day free trial into one primary button (signing in automatically syncs paid Pro or claims the 14-day trial with zero errors); tucked license/CDK key entry under a collapsed-by-default “Advanced” toggle; added a quick `中文 / EN` switch.
 - **On-Demand Bilingual PDF Engine (Scheme A)**: The main installer stays lightweight and fast (~8.4 MB); both the Zotero panel and web console now offer a 1-click “Download & Enable Engine” flow with live progress, COS/R2 automatic mirror fallback, and SHA-256 verification.
