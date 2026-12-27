@@ -6,7 +6,7 @@
 - **中文文档**：https://za.hesperosai.com/docs
 - **免费在线科研工具箱**：https://za.hesperosai.com/tools （假文献核验 / PRISMA 2020 流程图 / Karpathy 知识库蓝图，免登录即开即用）
 - **适配版本**：Zotero 7.0 及以上（含 Zotero 8）；桌面协同服务支持 macOS（Apple Silicon M1–M4）与 Windows 10/11（64 位）
-- **最新公开版本**：`v4.5.2`
+- **最新公开版本**：`v4.5.6`
 - **联系与反馈**：support@hesperosai.com
 
 ---
@@ -30,8 +30,8 @@
 
 ## 安装方式
 
-1. 前往 [官方下载页](https://za.hesperosai.com/download) 下载对应平台的桌面安装包（自动完成插件与本地服务部署）或独立 `.xpi` 插件包。
-2. 如手动安装 `.xpi`：打开 Zotero → `工具 → 插件` → 点击右上角齿轮 → `Install Add-on From File...` 选择 `.xpi` 文件并重启 Zotero。
+1. **推荐（新手一键安装）**：前往 [官方下载页](https://za.hesperosai.com/download) 或本仓库 [Releases](https://github.com/hesperos-lab/zotero-assistant/releases) 下载对应平台的桌面安装包（macOS Apple Silicon `.pkg` / Windows 64 位 `.exe`，约 8 MB），纯图形向导自动完成插件与本地协同引擎部署。
+2. **通过 Zotero 插件市场或手动安装 `.xpi`**：打开 Zotero → `工具 → 插件` → 点击右上角齿轮 → `Install Add-on From File...` 选择 `zotero-assistant.xpi` 并重启 Zotero。若仅安装了 `.xpi`，首次使用时按面板内提示下载约 8 MB 的本地协同引擎即可（默认随 Zotero 启动自动唤醒、关闭 Zotero 自动退出，不常驻后台占内存）。
 
 ---
 
