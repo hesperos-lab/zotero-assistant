@@ -7,7 +7,7 @@
 - **6 款免费在线科研工具箱**：https://za.hesperosai.com/tools/ （AI 假文献核验 / DOI 转 GB/T 7714 & BibTeX / SCI 期刊分区与 CCF 速查 / 文献综述对比矩阵 / PRISMA 2020 流程图 / Karpathy 知识库蓝图，免登录即开即用）
 - **English Homepage & Free Tools**：https://za.hesperosai.com/en/ · https://za.hesperosai.com/en/tools/
 - **适配版本**：**Zotero 7.0 – Zotero 11**（已支持 Zotero 10 / 11 多主窗口与新版架构）；本地桌面协同服务支持 **Windows 10/11（x64）** 与 **macOS（Apple Silicon M1–M4）**
-- **最新公开版本**：`v4.5.6`
+- **最新公开版本**：`v4.6.0`
 - **联系与反馈**：support@hesperosai.com
 
 ---
