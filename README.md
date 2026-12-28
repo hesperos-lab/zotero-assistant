@@ -1,11 +1,11 @@
 # Zotero Assistant
 
-**Zotero 7 / 8 本地文献精读、期刊指标查询、手稿引文核查与 Obsidian 双向同步插件**
+**Zotero 7–11 全能本地科研与 AI 文献精读工作台（期刊分区 · 划词与公式双语 PDF · 引文核查 · PRISMA 初筛 · Obsidian / MindLoom 同步）**
 
 - **官网与下载**：https://za.hesperosai.com/download
 - **中文文档**：https://za.hesperosai.com/docs
-- **免费在线科研工具箱**：https://za.hesperosai.com/tools （假文献核验 / PRISMA 2020 流程图 / Karpathy 知识库蓝图，免登录即开即用）
-- **适配版本**：Zotero 7.0 及以上（含 Zotero 8）；桌面协同服务支持 macOS（Apple Silicon M1–M4）与 Windows 10/11（64 位）
+- **6 款免费在线科研工具箱**：https://za.hesperosai.com/tools （AI 假文献核验 / DOI 转 GB/T 7714 & BibTeX / SCI 期刊分区与 CCF 速查 / 文献综述对比矩阵 / PRISMA 2020 流程图 / Karpathy 知识库蓝图，免登录即开即用）
+- **适配版本**：**Zotero 7.0 – Zotero 11**（已支持 Zotero 10 / 11 多主窗口与新版架构）；本地桌面协同服务支持 **Windows 10/11（x64）** 与 **macOS（Apple Silicon M1–M4）**
 - **最新公开版本**：`v4.5.6`
 - **联系与反馈**：support@hesperosai.com
 
@@ -14,24 +14,25 @@
 ## 核心功能
 
 ### 免费版（Free · 永久免费，无需登录）
-- **期刊指标与分区查询**：本地缓存中科院分区、JCR 分区、影响因子与 CCF 等级。
-- **PDF 阅读器划词翻译**：保留学术术语上下文，支持生词本沉淀。
-- **外部辅助工具发现与状态检测**。
+- **期刊指标与分区常亮列**：文献列表直显中科院分区（含 Top 标记）、JCR Q1–Q4、影响因子与计算机 CCF A/B/C 等级（本地 SQLite 离线缓存，秒开不卡）。
+- **PDF 阅读器划词翻译与学术生词本**：保留专业术语上下文，就地弹出双语译文并沉淀生词。
+- **阅读进度条与 Obsidian 同步状态列**：自动追踪文献阅读进度。
 - **100% 本地硬盘存储**：不静默上传用户 PDF 全文与笔记。
 
-### 专业版（Pro · 含 14 天免费试用，无需提前绑卡）
-- **手稿引文真伪与本地 PDF 原文逐句核查（v4.5 新增）**：粘贴草稿段落、LaTeX `\cite{}` 或参考文献列表，优先比对本地 Zotero PDF 全文，识别夸大引述、否定结论漏读与虚构引文，导出净版 `.bib`。
-- **PRISMA 2020 双盲文献初筛工作台（v4.5 新增）**：选定任意集合执行双角色背靠背初筛，去重、冲突置顶人工裁决、可选写回 Zotero 标签并生成可投稿 PRISMA 2020 SVG 流程图。
-- **多智能体文献精读与保留公式双语 PDF 排版**。
-- **Obsidian / MindLoom 原生联动（v4.5 新增）**：支持综述矩阵导出为 MindLoom 原生多维表格（`.table.md`）与 PRISMA 流程图（`.flow.md`），重复同步无损保留个人批注。
-- **7 天离线照常使用**。
+### 专业版（Pro · 含 14 天全功能免费试用，无需提前绑卡）
+- **多智能体带页码精读**：接入本机已有 Claude Code / Codex / AntiGravity 或第三方 API，支持单 Agent 与多角色交叉挑刺，所有结论强制附带精确 PDF 原文页码跳转。
+- **保留公式整篇双语对照 PDF**：内置 BabelDOC 版面保真引擎，翻译双栏论文不炸数学公式、图表与排版。
+- **手稿引文真伪与本地 PDF 逐句核查**：粘贴草稿、LaTeX `\cite{}` 或参考文献列表，结合 Crossref / OpenAlex 与本地 Zotero PDF 原文揪出假文献、错年份与张冠李戴，导出净版 `.bib`。
+- **PRISMA 2020 双盲文献初筛**：选定任意集合执行双角色背靠背初筛、冲突置顶人工裁决、可选写回 `ZA:PRISMA-*` 标签并导出出版级 PRISMA 2020 矢量图。
+- **Obsidian / WikiLoom / MindLoom 原生双向同步**：双区锁定无损同步绝不覆盖手写笔记，支持将综述对比矩阵导出为 MindLoom 多维表格（`.table.md`）与流程图（`.flow.md`）。
+- **内置 MCP 服务与 7 天离线使用**。
 
 ---
 
 ## 安装方式
 
-1. **推荐（新手一键安装）**：前往 [官方下载页](https://za.hesperosai.com/download) 或本仓库 [Releases](https://github.com/hesperos-lab/zotero-assistant/releases) 下载对应平台的桌面安装包（macOS Apple Silicon `.pkg` / Windows 64 位 `.exe`，约 8 MB），纯图形向导自动完成插件与本地协同引擎部署。
-2. **通过 Zotero 插件市场或手动安装 `.xpi`**：打开 Zotero → `工具 → 插件` → 点击右上角齿轮 → `Install Add-on From File...` 选择 `zotero-assistant.xpi` 并重启 Zotero。若仅安装了 `.xpi`，首次使用时按面板内提示下载约 8 MB 的本地协同引擎即可（默认随 Zotero 启动自动唤醒、关闭 Zotero 自动退出，不常驻后台占内存）。
+1. **推荐（新手一键安装 / AI 一句话安装）**：前往 [官方下载页](https://za.hesperosai.com/download) 复制一句话发给豆包 / WorkBuddy / Claude Code / Codex 自动安装，或下载对应平台的图形向导安装包（macOS Apple Silicon `.pkg` / Windows 10/11 64 位 `.exe`，约 8 MB）。
+2. **通过 Zotero 插件市场或手动安装 `.xpi`**：在 Zotero 7–11 中打开 `工具 → 插件` → 点击右上角齿轮 → `Install Add-on From File...` 选择 `zotero-assistant.xpi` 并重启 Zotero。若仅安装了 `.xpi`，首次打开面板按引导下载约 8 MB 本地协同服务即可（默认随 Zotero 启动自动唤醒、关闭 Zotero 自动退出，零后台常驻占内存）。
 
 ---
 
