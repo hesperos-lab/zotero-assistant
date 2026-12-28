@@ -1,5 +1,11 @@
 # Changelog
 
+## v4.6.0 (2026-12-28)
+- **Zotero 7–11 Full Compatibility & Reliable External Links**: Verified on Zotero 10.0.11 with multi-window popup routing for Zotero 11; added ShadowRoot external-link interception via `Zotero.launchURL` and automatic website fallback when clicking download/upgrade links before installing the desktop companion.
+- **ZA-to-MindLoom Research Bridge v1.0**: Right-click items in Zotero or click "Send to MindLoom" inside the panel to send structured evidence matrices (`.table.md`), PDF annotations, and verified claims directly to MindLoom (Obsidian or Desktop).
+- **10-Engine Pure-Rust Academic Kernel & Expanded MCP**: Added zero-token Rust engines for citation linting, 5-style citation rendering (GB/T 7714 / APA 7 / IEEE / BibTeX / RIS), ISO-4 journal abbreviation & custom citekeys, reference parsing, IMRaD & Swales discourse moves, figure/table indexing, safe PDF attachment organization, library reading analytics, and standalone `.bib`/`.ris` import.
+- **Console UI v2, DeepSeek Harness & Usage Analytics**: Redesigned local console with Token/Cost usage analytics & heatmap, live model discovery, custom multi-agent team presets, and DeepSeek Harness (`dsh`) integration.
+
 ## v4.5.6 (2026-12-27)
 - **Zotero-Managed Auto-Wake & Auto-Exit**: The local companion engine now starts on demand when Zotero opens and cleanly exits (with full child-process cleanup) when Zotero closes—zero idle background footprint; added 1-click "Restart Core" controls in the Zotero panel and console.
 - **Standalone `.xpi` Plugin-Market Onboarding**: When users install only `zotero-assistant.xpi` from a plugin market, the offline bar and trial card now surface a direct download link for the ~8 MB companion engine alongside a Retry button.
