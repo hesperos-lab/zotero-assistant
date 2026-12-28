@@ -2,9 +2,10 @@
 
 **Zotero 7–11 全能本地科研与 AI 文献精读工作台（期刊分区 · 划词与公式双语 PDF · 引文核查 · PRISMA 初筛 · Obsidian / MindLoom 同步）**
 
-- **官网与下载**：https://za.hesperosai.com/download
-- **中文文档**：https://za.hesperosai.com/docs
-- **6 款免费在线科研工具箱**：https://za.hesperosai.com/tools （AI 假文献核验 / DOI 转 GB/T 7714 & BibTeX / SCI 期刊分区与 CCF 速查 / 文献综述对比矩阵 / PRISMA 2020 流程图 / Karpathy 知识库蓝图，免登录即开即用）
+- **官网与下载**：https://za.hesperosai.com/download/
+- **中文文档**：https://za.hesperosai.com/docs/
+- **6 款免费在线科研工具箱**：https://za.hesperosai.com/tools/ （AI 假文献核验 / DOI 转 GB/T 7714 & BibTeX / SCI 期刊分区与 CCF 速查 / 文献综述对比矩阵 / PRISMA 2020 流程图 / Karpathy 知识库蓝图，免登录即开即用）
+- **English Homepage & Free Tools**：https://za.hesperosai.com/en/ · https://za.hesperosai.com/en/tools/
 - **适配版本**：**Zotero 7.0 – Zotero 11**（已支持 Zotero 10 / 11 多主窗口与新版架构）；本地桌面协同服务支持 **Windows 10/11（x64）** 与 **macOS（Apple Silicon M1–M4）**
 - **最新公开版本**：`v4.5.6`
 - **联系与反馈**：support@hesperosai.com
@@ -31,7 +32,7 @@
 
 ## 安装方式
 
-1. **推荐（新手一键安装 / AI 一句话安装）**：前往 [官方下载页](https://za.hesperosai.com/download) 复制一句话发给豆包 / WorkBuddy / Claude Code / Codex 自动安装，或下载对应平台的图形向导安装包（macOS Apple Silicon `.pkg` / Windows 10/11 64 位 `.exe`，约 8 MB）。
+1. **推荐（新手一键安装 / AI 一句话安装）**：前往 [官方下载页](https://za.hesperosai.com/download/) 复制一句话发给豆包 / WorkBuddy / Claude Code / Codex 自动安装，或下载对应平台的图形向导安装包（macOS Apple Silicon `.pkg` / Windows 10/11 64 位 `.exe`，约 8 MB）。
 2. **通过 Zotero 插件市场或手动安装 `.xpi`**：在 Zotero 7–11 中打开 `工具 → 插件` → 点击右上角齿轮 → `Install Add-on From File...` 选择 `zotero-assistant.xpi` 并重启 Zotero。若仅安装了 `.xpi`，首次打开面板按引导下载约 8 MB 本地协同服务即可（默认随 Zotero 启动自动唤醒、关闭 Zotero 自动退出，零后台常驻占内存）。
 
 ---
