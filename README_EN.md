@@ -5,7 +5,7 @@
 - **Website & Downloads**: https://za.hesperosai.com/en/download
 - **6 Free Browser Tools (No Login)**: https://za.hesperosai.com/en/tools (AI Fake Citation Checker, DOI/arXiv to BibTeX & APA 7 Converter, Journal Quartile & OpenAlex APC Finder, Literature Matrix Builder, PRISMA 2020 Diagram Generator, Karpathy LLM Wiki Vault Blueprint)
 - **Compatibility**: **Zotero 7.0 – Zotero 11** (including Zotero 10 & 11 multi-window support); local desktop companion for **Windows 10/11 (x64)** & **macOS (Apple Silicon M1–M4)**
-- **Latest Release**: `v4.5.6`
+- **Latest Release**: `v4.6.0`
 - **Support**: support@hesperosai.com
 
 ---
