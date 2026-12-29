@@ -1,5 +1,13 @@
 # 更新日志
 
+## v5.0.0（2026-12-29）
+- **旗舰大版本：装一个顶十个 · Zotero × Obsidian × Word 端到端科研生产力引擎**。
+- **【Free 永久免费】纯 Rust 全能文献工具箱（一站替代 Jasminum / Zoplicate / Better BibTeX 基础 / Attanger / 撤稿体检）**：新增中文 CNKI/万方/硕博论文题录与多级 PDF 大纲识别、三层智能去重与白名单（DOI/PMID/arXiv/预印本转正/模糊去重）、100% 合法 OA 全文瀑布补全（Unpaywall / OpenAlex / arXiv / Europe PMC / Semantic Scholar）、撤稿/EoC/PubPeer 与中科院预警期刊诚信扫描、下载目录 PDF 智能匹配与安全废纸篓体检，以及 Live `.bib` / CSL-JSON 原子导出与 GB/T 7714-2025 快捷复制。
+- **【Free 永久免费】期刊指标常亮列与阅读流体验全面升级**：中科院 Top / JCR / IF / CCF 常亮列支持 EasyScholar 自定义数据集、本地知识库 JSON 导入导出与设置页各列独立开关；Zotero PDF 阅读器新增悬停引文/图表卡、`Alt+1..5` 阅读流标签与 `Cmd/Ctrl+Shift+C` 快捷引文面板。
+- **【Free + Pro】24 套 Obsidian 学科笔记模板商城**：永久免费开放 8 套学术笔记模板，Pro 解锁 16 套学科精品模板 + 自定义模板包 JSON 导入导出（覆盖临床 PICO/RCT、计算机顶会复现、社科实证、人文法学、基金评审与卡片盒知识图谱），坚持双区无损合并绝不覆盖手写想法。
+- **【Pro 旗舰能力】Obsidian → 学术 Word (`.docx`) & LaTeX (`.tex + .bib`) 零 Pandoc 原生出版工作台**：纯 Rust 原生 OOXML 引擎直接将含 `[@citekey]` 的 Markdown 草稿渲染为中文学位论文规范（黑体/宋体/1.5倍行距/三线表/上标引文/GB/T 7714-2025）或英文顶刊排版（APA 7 / IEEE / Nature / Vancouver / MLA 9）。
+- **【MCP 生态扩容】8 客户端一键 MCP 配置向导 + `<20ms` 中英混合本地检索 + 8 项新 MCP 工具**：一键接入 Claude Desktop/Code、Codex、Cursor、Windsurf、VS Code、Antigravity、WorkBuddy，内置 MCP 工具扩展至 19+ 项。
+
 ## v4.6.0（2026-12-28）
 - **Zotero 7–11 全面适配与面板外链根治**：实机通过 Zotero 10.0.11 验证并修复 Zotero 11 多主窗口划词路由；在插件侧边栏根层接入 `Zotero.launchURL` 统一外链拦截，仅装 `.xpi` 未装桌面引擎时点击「下载桌面引擎 / 购买授权」可 100% 稳定拉起系统浏览器并自动降级跳官网，消除死链。
 - **Zotero Assistant → MindLoom 科研桥接 v1.0**：支持在 Zotero 文献条目右键或侧边栏一键将文献证据矩阵（`.table.md`）、PDF 批注与已核验证据链发送到 MindLoom（Obsidian 插件或桌面端）。
