@@ -2,8 +2,8 @@
 
 **One Pure-Rust Engine Replacing 10 Add-ons · Zotero × Obsidian × Word End-to-End Research Productivity Workbench for Zotero 7–11.**
 
-- **Website & Downloads**: https://za.hesperosai.com/en/download
-- **6 Free Browser Tools (No Login)**: https://za.hesperosai.com/en/tools (AI Fake Citation Checker, DOI/arXiv to BibTeX & APA 7 Converter, Journal Quartile & OpenAlex APC Finder, Literature Matrix Builder, PRISMA 2020 Diagram Generator, Karpathy LLM Wiki Vault Blueprint)
+- **Website & Downloads**: https://za.hesperosai.com/en/download/
+- **6 Free Browser Tools (No Login)**: https://za.hesperosai.com/en/tools/ (AI Fake Citation Checker, DOI/arXiv to BibTeX & APA 7 Converter, Journal Quartile & OpenAlex APC Finder, Literature Matrix Builder, PRISMA 2020 Diagram Generator, Karpathy LLM Wiki Vault Blueprint)
 - **Compatibility**: **Zotero 7.0 – Zotero 11** (including Zotero 10 & 11 multi-window support); local desktop companion for **Windows 10/11 (x64)** & **macOS (Apple Silicon M1–M4)**
 - **Latest Release**: `v5.0.0`
 - **Support**: support@hesperosai.com
@@ -40,11 +40,22 @@
 
 ## Installation
 
-1. **Recommended (AI Prompt-to-Install or One-Click Installer)**: Visit [za.hesperosai.com/en/download](https://za.hesperosai.com/en/download) to copy the one-line AI install prompt, or download the macOS Apple Silicon (`.pkg`) / Windows 10/11 64-bit (`.exe`) wizard (~8 MB).
+1. **Recommended (AI Prompt-to-Install or One-Click Installer)**: Visit [za.hesperosai.com/en/download/](https://za.hesperosai.com/en/download/) to copy the one-line AI install prompt, or download the macOS Apple Silicon (`.pkg`) / Windows 10/11 64-bit (`.exe`) wizard (~8 MB).
 2. **Plugin Market / Manual `.xpi` Install**: Install `zotero-assistant.xpi` in Zotero 7–11 via `Tools → Plugins → Install Add-on From File...`. Follow the in-panel prompt to fetch the ~8 MB local companion engine (auto-starts with Zotero and exits automatically when Zotero closes).
+
+---
+
+## Remote MCP & Ecosystem
+
+- **Local Library MCP (19+ tools)**: `http://127.0.0.1:23333/mcp`
+- **Zero-Install Remote Streamable-HTTP MCP**:
+  - Global (Claude / ChatGPT / Codex / Antigravity): `https://mcp.hesperosai.com/zotero/mcp` · Omni Suite: `https://mcp.hesperosai.com/mcp`
+  - Mainland China (Tencent WorkBuddy): `https://mcp.sukli.top/zotero/mcp`
+  - Cloud tools: `zotero_clean_bibtex`, `zotero_format_bibliography` (APA 7, GB/T 7714, Vancouver), `zotero_build_literature_matrix`, `zotero_build_mindloom_bridge`
+- **Hesperos Ecosystem**: [Hesperos Home](https://hesperosai.com/) · [Research Guides](https://hesperosai.com/docs/guides) · [MindLoom](https://mindloom.hesperosai.com/) · [WikiLoom (MIT)](https://github.com/hesperos-lab/wikiloom) · [WePress](https://wepress.sukli.top/) · [Lumno Ultra (GPL-3.0)](https://github.com/hesperos-lab/lumno-ultra)
 
 ---
 
 ## Privacy
 
-Zotero library files and PDFs stay on your local machine. Network calls only occur when you explicitly query public scholarly metadata (Crossref / OpenAlex / Unpaywall / PubPeer) or activate/sync your account. See [Privacy Policy](https://za.hesperosai.com/privacy).
+Zotero library files and PDFs stay on your local machine. Network calls only occur when you explicitly query public scholarly metadata (Crossref / OpenAlex / Unpaywall / PubPeer) or activate/sync your account. See [Privacy Policy](https://za.hesperosai.com/privacy/).
