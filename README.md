@@ -47,8 +47,19 @@
 
 ---
 
+## 远程 MCP 与科研知识库生态
+
+- **本地文库 MCP（19+ 工具）**：`http://127.0.0.1:23333/mcp`（直连本机 Zotero 7–11 SQLite 与 PDF 全文）
+- **免安装远程 Streamable-HTTP MCP**：
+  - 全球端点（Claude / ChatGPT / Codex / Antigravity）：`https://mcp.hesperosai.com/zotero/mcp`（全能套件：`https://mcp.hesperosai.com/mcp`）
+  - 中国大陆高速端点（腾讯 WorkBuddy / 国内直连）：`https://mcp.sukli.top/zotero/mcp`
+  - 云端工具：BibTeX 专有名词清洗去重（`zotero_clean_bibtex`）、APA 7 / GB/T 7714 / Vancouver 引文格式化（`zotero_format_bibliography`）、15 列文献综述对比矩阵（`zotero_build_literature_matrix`）与 MindLoom 科研桥接（`zotero_build_mindloom_bridge`）
+- **Hesperos 科研与写作生态**：[Hesperos 主站](https://hesperosai.com/) · [科研实战指南](https://hesperosai.com/docs/guides) · [MindLoom 思维导图与多维表](https://mindloom.hesperosai.com/) · [WikiLoom 开源 AI 知识库 (MIT)](https://github.com/hesperos-lab/wikiloom) · [WePress 公众号排版](https://wepress.sukli.top/) · [Lumno Ultra (GPL-3.0)](https://github.com/hesperos-lab/lumno-ultra)
+
+---
+
 ## 隐私与合规说明
 
 - 文献库数据库（`zotero.sqlite`）与 PDF 附件均在用户本机只读访问；如需写回标签/笔记，通过插件安全队列执行。
 - 仅在用户主动触发联网核验（如 Crossref / OpenAlex / Unpaywall / PubPeer 公开元数据查询或账户授权校验）时发起对应请求。
-- 插件不含广告、不捆绑无关软件、不静默上传文库内容。详见 [隐私政策](https://za.hesperosai.com/privacy)。
+- 插件不含广告、不捆绑无关软件、不静默上传文库内容。详见 [隐私政策](https://za.hesperosai.com/privacy/)。
