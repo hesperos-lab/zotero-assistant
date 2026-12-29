@@ -1,5 +1,13 @@
 # Changelog
 
+## v5.0.0 (2026-12-29)
+- **All-in-One Flagship Release — One Pure-Rust Engine Replacing 10 Add-ons (Zotero × Obsidian × Word End-to-End)**.
+- **[Free Forever] Pure-Rust All-in-One Literature Toolbox** (replaces Jasminum / Zoplicate / Better BibTeX basics / Attanger / retraction checkers): Added Chinese CNKI/Wanfang/thesis metadata & hierarchical PDF outline extraction, 3-tier deduplication + whitelist (exact DOI/PMID/arXiv/ISBN, preprint → published auto-promotion, CJK/EN fuzzy matching), 100% legal OA full-text PDF waterfall (Unpaywall / OpenAlex / arXiv / Europe PMC / Semantic Scholar), Retraction/EoC/PubPeer & CAS warning-journal integrity radar, smart Downloads PDF matcher & safe trash audit, and Live `.bib` / CSL-JSON atomic export with GB/T 7714-2025 quick copy.
+- **[Free Forever] Enhanced Journal Metrics Columns & PDF Reading-Flow UX**: Inline CAS Top / JCR / IF / CCF columns now support EasyScholar custom datasets, local JSON knowledge-base import/export, and independent per-column visibility toggles; added PDF reader hover citation/figure cards, `Alt+1..5` reading-flow tags, and `Cmd/Ctrl+Shift+C` quick citation palette.
+- **[Free + Pro] 24-Template Obsidian Academic Marketplace**: 8 free-forever academic note templates plus 16 Pro discipline templates & custom JSON pack import/export (clinical PICO/RCT, CS conference reproducibility, social science empirical, humanities/law, grant review & Zettelkasten), all preserving handwritten thoughts via two-zone lossless merge.
+- **[Pro Flagship] Zero-Pandoc Obsidian → Academic Word (`.docx`) & LaTeX (`.tex + .bib`) Publishing Workbench**: Pure-Rust native OOXML engine compiling `[@citekey]` Markdown drafts directly into Chinese thesis formatting (SimSun/SimHei, 1.5x line spacing, three-line tables, superscript citations, GB/T 7714-2025) or top English journal styles (APA 7 / IEEE / Nature / Vancouver / MLA 9).
+- **[MCP Ecosystem Expansion] 8-Client 1-Click MCP Wizard + `<20ms` Hybrid Search + 8 New MCP Tools**: One-click setup for Claude Desktop/Code, Codex, Cursor, Windsurf, VS Code, Antigravity & WorkBuddy, `<20ms` CJK+EN BM25F local hybrid search, and 19+ built-in MCP tools.
+
 ## v4.6.0 (2026-12-28)
 - **Zotero 7–11 Full Compatibility & Reliable External Links**: Verified on Zotero 10.0.11 with multi-window popup routing for Zotero 11; added ShadowRoot external-link interception via `Zotero.launchURL` and automatic website fallback when clicking download/upgrade links before installing the desktop companion.
 - **ZA-to-MindLoom Research Bridge v1.0**: Right-click items in Zotero or click "Send to MindLoom" inside the panel to send structured evidence matrices (`.table.md`), PDF annotations, and verified claims directly to MindLoom (Obsidian or Desktop).
