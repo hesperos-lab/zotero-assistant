@@ -12,14 +12,14 @@ body:
     id: version
     attributes:
       label: Zotero Assistant 版本 / Version
-      placeholder: "e.g. 4.5.0"
+      placeholder: "e.g. 5.0.0"
     validations:
       required: true
   - type: input
     id: zotero-version
     attributes:
       label: Zotero 版本 / Zotero Version
-      placeholder: "e.g. Zotero 7.0.15"
+      placeholder: "e.g. Zotero 7.0.15 / Zotero 10.0.11"
     validations:
       required: true
   - type: dropdown
