@@ -1,7 +1,9 @@
 # Changelog
 
-## v5.0.1 (2026-12-29)
-- **Obsidian → Word / LaTeX Publisher & UI Polish**: Fixed citation style deserialization (`gbt7714_2025`) in the `/publish` studio and added explicit GB/T 7714-2025 Numeric & Author-Date options; refined the 8-client MCP card grid to prevent button/label wrapping at 1440px, aligned Template Gallery header actions onto a single row, and eliminated stale fallback version flicker.
+## v5.0.1 (2026-12-30)
+- **Windows Browser Sign-In & Obsidian Deep-Link Fix**: Replaced all Windows `cmd /C start` browser and URI launchers (daemon OAuth login, Obsidian deep-link opener, and installer wizard) with native Win32 `ShellExecuteW` (`shell32.dll`) so multi-parameter URLs containing `&` are never truncated on Windows 10/11.
+- **Direct Console Login & Waiting-State Fallbacks**: Local console now opens OAuth authorization tabs directly in the browser (`openBrowser: false`), and both the local console and Zotero sidebar panel display **Open Login Link** and **Copy Link** fallback controls while waiting for sign-in.
+- **Publisher, Downloads & UI Polish**: Fixed GB/T 7714-2025 citation style deserialization (`gbt7714_2025`) in the `/publish` studio, routed global/domestic download CTAs through the allowlisted download redirector, and refined the 8-client MCP card layout.
 
 ## v5.0.0 (2026-12-29)
 - **All-in-One Flagship Release — One Pure-Rust Engine Replacing 10 Add-ons (Zotero × Obsidian × Word End-to-End)**.
