@@ -1,5 +1,8 @@
 # 更新日志
 
+## v5.0.1（2026-12-29）
+- **Obsidian → Word / LaTeX 出版台引文制式别名修复与体验精修**：修复 `/publish` 工作台默认选择 `GB/T 7714-2025` 引文实时解析与导出触发 422 校验错误的问题（同时补齐 `gbt7714_2025` 与国标著者-出版年制全选项）；优化 8 客户端 MCP 卡片网格与按钮单行排版、模板商城页头按钮对齐及版本状态初始显示。
+
 ## v5.0.0（2026-12-29）
 - **旗舰大版本：装一个顶十个 · Zotero × Obsidian × Word 端到端科研生产力引擎**。
 - **【Free 永久免费】纯 Rust 全能文献工具箱（一站替代 Jasminum / Zoplicate / Better BibTeX 基础 / Attanger / 撤稿体检）**：新增中文 CNKI/万方/硕博论文题录与多级 PDF 大纲识别、三层智能去重与白名单（DOI/PMID/arXiv/预印本转正/模糊去重）、100% 合法 OA 全文瀑布补全（Unpaywall / OpenAlex / arXiv / Europe PMC / Semantic Scholar）、撤稿/EoC/PubPeer 与中科院预警期刊诚信扫描、下载目录 PDF 智能匹配与安全废纸篓体检，以及 Live `.bib` / CSL-JSON 原子导出与 GB/T 7714-2025 快捷复制。
