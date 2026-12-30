@@ -1,5 +1,8 @@
 # Changelog
 
+## v5.0.1 (2026-12-29)
+- **Obsidian → Word / LaTeX Publisher & UI Polish**: Fixed citation style deserialization (`gbt7714_2025`) in the `/publish` studio and added explicit GB/T 7714-2025 Numeric & Author-Date options; refined the 8-client MCP card grid to prevent button/label wrapping at 1440px, aligned Template Gallery header actions onto a single row, and eliminated stale fallback version flicker.
+
 ## v5.0.0 (2026-12-29)
 - **All-in-One Flagship Release — One Pure-Rust Engine Replacing 10 Add-ons (Zotero × Obsidian × Word End-to-End)**.
 - **[Free Forever] Pure-Rust All-in-One Literature Toolbox** (replaces Jasminum / Zoplicate / Better BibTeX basics / Attanger / retraction checkers): Added Chinese CNKI/Wanfang/thesis metadata & hierarchical PDF outline extraction, 3-tier deduplication + whitelist (exact DOI/PMID/arXiv/ISBN, preprint → published auto-promotion, CJK/EN fuzzy matching), 100% legal OA full-text PDF waterfall (Unpaywall / OpenAlex / arXiv / Europe PMC / Semantic Scholar), Retraction/EoC/PubPeer & CAS warning-journal integrity radar, smart Downloads PDF matcher & safe trash audit, and Live `.bib` / CSL-JSON atomic export with GB/T 7714-2025 quick copy.
