@@ -1,5 +1,10 @@
 # Changelog
 
+## v5.0.2 (2026-12-30)
+- **Windows In-Place Upgrade & Auto-Restart Fix**: Setup installer now gracefully stops outdated running `zotero-daemon.exe` processes before performing Windows `.exe.old` / `.xpi.old` atomic swaps, verifies the upgraded daemon restarts on the target version, and replaces interpolated `cmd /C` daemon self-restart with an env-var-driven PowerShell waiter safe for paths containing spaces or `&`.
+- **Zotero Panel Direct OAuth Launch + Win32 COM STA**: All three Zotero sidebar sign-in entry points (`LoginView`, `ProGateCard`, `LicenseSettingsSection`) now pass `openBrowser: false` and open `authorizeUrl` directly via `Zotero.launchURL`, while daemon/installer `ShellExecuteW` calls run on dedicated STA-initialized COM threads.
+- **Windows In-Zotero Engine Bootstrap Fix**: Canonicalized the Windows platform identifier in `plugin/modules/daemon-installer.js` (`windows`, matching App Hub's canonical catalog alongside server-side alias normalization) and added SemVer upgrade detection so stale local engines are automatically replaced instead of silently reused.
+
 ## v5.0.1 (2026-12-30)
 - **Windows Browser Sign-In & Obsidian Deep-Link Fix**: Replaced all Windows `cmd /C start` browser and URI launchers (daemon OAuth login, Obsidian deep-link opener, and installer wizard) with native Win32 `ShellExecuteW` (`shell32.dll`) so multi-parameter URLs containing `&` are never truncated on Windows 10/11.
 - **Direct Console Login & Waiting-State Fallbacks**: Local console now opens OAuth authorization tabs directly in the browser (`openBrowser: false`), and both the local console and Zotero sidebar panel display **Open Login Link** and **Copy Link** fallback controls while waiting for sign-in.
