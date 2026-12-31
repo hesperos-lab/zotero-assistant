@@ -1,5 +1,10 @@
 # 更新日志
 
+## v5.0.2（2026-12-30）
+- **Windows 覆盖升级全链路根治**：安装程序覆盖升级时先通过 `/api/v1/system/shutdown` 自动停止旧版运行中的 `zotero-daemon.exe`，采用 Windows `.exe.old` / `.xpi.old` 原子替换规避文件占用报错，并校验重启后运行的新版本；桌面引擎自更新重启同步升级为基于环境变量的 PowerShell 进程等待拉起，彻底兼容含空格或 `&` 的用户目录。
+- **Zotero 侧栏原生直开 OAuth 授权页**：Zotero 侧栏登录页、Pro 引导卡与设置页 3 处「一键登录」全部改为传入 `openBrowser: false` 并直接通过 `Zotero.launchURL` 拉起完整授权链接，同时为后台 `ShellExecuteW` 补齐 Win32 STA COM 初始化与独立线程执行。
+- **Windows 插件内一键安装与自动升级引擎修复**：统一 `daemon-installer.js` 与 App Hub 的 Windows 平台标识（`windows` / `win32` 双向兼容），并在检测到已装旧版引擎时自动升级替换，修复仅装 `.xpi` 时 Windows 端提示未找到适配引擎的问题。
+
 ## v5.0.1（2026-12-30）
 - **Windows 浏览器一键登录与 Obsidian 跳转根治修复**：将桌面引擎、Obsidian 深度链接与安装向导中的 Windows 浏览器/协议拉起全部升级为原生 Win32 `ShellExecuteW`（`shell32.dll`），彻底消除含 `&` 多参数链接在 Windows 10/11 下被 `cmd.exe` 截断导致登录失败的问题。
 - **本地控制台直开登录页与等待态兜底**：本地控制台登录改为由当前浏览器直接打开授权页（`openBrowser: false`），并在控制台与 Zotero 侧栏等待登录态新增「打开登录链接 / 复制登录链接」兜底按钮，弹窗被拦截亦可顺畅完成授权。
